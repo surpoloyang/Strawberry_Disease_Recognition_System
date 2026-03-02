@@ -13,7 +13,7 @@ OpenMMLab provides a complete toolchain: MMPretrain for training, MMRazor for co
 
 The entire system follows a clear multi-stage process, as shown in the diagram below:
 
-![Figure 1 System Blueprint](img/Fig1.svg)
+![Figure 1 System Blueprint](img/Fig1_en.png)
 
 **Figure 1 System Blueprint**
 
